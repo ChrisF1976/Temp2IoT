@@ -9,6 +9,10 @@ Very basic IoT thermometer with REST API and Web-UI. Implemented according to th
 * REST API for integration with master systems (e.g. ioBroker)
 * Configuration also via a web UI
 
+### New in v2.3.09-b
+* Fixed: with swapped sensors, the web UI showed the values under the wrong names after the first refresh
+* Fixed: the setup page shows the firmware version again
+
 ### New in v2.3.08-b
 * Shows `NaN` instead of `999.90` if a sensor cannot be read, invalid values are no longer included in the mean values
 * A failed reading is repeated up to two times, sensors which were not found at startup are detected automatically
@@ -17,7 +21,7 @@ Very basic IoT thermometer with REST API and Web-UI. Implemented according to th
 ### New in v2.3.07-b
 * Automatic reconnect if the WiFi connection is lost, restart after 10 minutes without success
 * The setup WiFi `Temp2IoT` closes after 3 minutes without access, then the device restarts and tries to connect again
-* Scheduled restart every 7 days (`SCHEDULED_RESTART_DAYS` in `Temp2IoT.ino`, `0` = disabled)
+* Optional scheduled restart, disabled by default (`SCHEDULED_RESTART_DAYS` in `Temp2IoT.ino`)
 * WiFi power saving is disabled for better reachability
 * Fixed: buffer overflow at temperatures of -10 °C and below
 
@@ -28,11 +32,11 @@ Very basic IoT thermometer with REST API and Web-UI. Implemented according to th
 
 | Description          | Qty.   | Price     | ASIN (partner-link from amazon.de)    |
 |----------------------|--------|----------:|---------------------------------------|
-| WeMos D1 mini        | 1      | EUR 6,49  | [B01N9RXGHY](https://amzn.to/3clRAiP) |
-| DS18B20 waterproof   | 1 or 2 | EUR 3,50  | [B01MZG48OE](https://amzn.to/2NQUkvc) |
-| Resistor 2K2 (0,6 W) | 1      | EUR 0,99  | [B007R3QXUE](https://amzn.to/3ja1jww) |
+| WeMos D1 mini        | 1      | EUR 5,00  | [B01N9RXGHY](https://amzn.to/3clRAiP) |
+| DS18B20 waterproof   | 1 or 2 | EUR 3,35  | [B0HQGTFBZB](https://link.amazon/B0gLB6dzs) |
+| Resistor 2K2 (0,6 W) | 1      | EUR 1,99  | [B007R3QXUE](https://amzn.to/3ja1jww) |
 |----------------------|--------|-----------|---------------------------------------|
-| Total                |        | EUR 10,98 |                                       |
+| Total                |        | EUR 10,34 |                                       |
 
 *quoted prices from 2022/09/08*
 
